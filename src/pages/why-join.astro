@@ -55,7 +55,7 @@ const further = [
   },
   {
     title: 'Take it outside school',
-    text: 'The project is yours. Keep building it, or start your own organisation around it.',
+    text: "The project is yours. Robotics members own the robot they paid for, and after the BA it's up to them whether to put it to use. Keep building it, or start your own organisation around it.",
   },
 ];
 ---
@@ -184,14 +184,12 @@ const further = [
       </div>
       <ol class="need-list">
         <li>
-          <span class="n">1</span>
           <div>
             <h3>A working laptop, every class</h3>
             <p>Every project, software or robotics, is planned, coded and tested on a laptop. Without one, you can't work on yours.</p>
           </div>
         </li>
         <li>
-          <span class="n">2</span>
           <div>
             <h3>A willingness to learn</h3>
             <p>
@@ -279,9 +277,8 @@ const further = [
     line-height: 0.98;
     letter-spacing: -0.035em;
   }
-  /* Robotics is always classroom blue on this site */
   .accent {
-    color: var(--blue);
+    color: var(--orange);
   }
   .huge {
     display: block;
@@ -380,19 +377,6 @@ const further = [
     display: grid;
     gap: 10px;
   }
-  .track li {
-    position: relative;
-    padding-left: 22px;
-  }
-  .track li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.55em;
-    width: 9px;
-    height: 9px;
-    background: currentColor;
-  }
   .track-robotics ul {
     color: #dbe4f5;
   }
@@ -404,8 +388,7 @@ const further = [
     gap: 0 clamp(24px, 4vw, 56px);
   }
   .further li {
-    padding: 22px 0;
-    border-top: 2px solid var(--navy);
+    padding: 18px 0;
   }
   .further h3 {
     font-size: 23px;
@@ -439,17 +422,8 @@ const further = [
     gap: 10px;
   }
   .led-text li {
-    position: relative;
-    padding-left: 22px;
-  }
-  .led-text li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.55em;
-    width: 9px;
-    height: 9px;
-    background: var(--blue);
+    color: var(--text);
+    font-weight: 600;
   }
   .needs {
     display: grid;
@@ -466,21 +440,8 @@ const further = [
     display: grid;
     gap: 14px;
   }
-  .need-list li {
-    display: grid;
-    grid-template-columns: 64px 1fr;
-    gap: 16px;
-    padding: 22px 24px;
-    background: var(--surface);
-    border-left: 6px solid var(--orange);
-    border-radius: 4px;
-  }
-  .need-list .n {
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: 52px;
-    line-height: 0.85;
-    color: var(--blue);
+  .need-list {
+    gap: 26px;
   }
   .need-list h3 {
     font-size: 22px;

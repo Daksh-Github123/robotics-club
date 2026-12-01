@@ -3,21 +3,20 @@ title: Searchable Pathfinder
 tagline: A website version of the school's Pathfinder behaviour charts, so teachers and staff can search for any offence instead of reading paper charts.
 academicYear: "2026-27"
 stream: software
+sprint: 1
 date: 2026-11-01
 categories: [Software, Website]
 status: building
 featured: true
 outcome: The school's paper behaviour charts, turned into a searchable website by two students. It's already live, and a teacher has given positive feedback.
 size: wide
-team: [Reyansh Sen (coding), Aayush (design and marketing)]
+team: [Reyansh Sen (coding), Aayush Sharma (design and marketing)]
 tech: [Google Sites, OCR]
 links:
   - label: Open Pathfinder
     url: https://sites.google.com/inventureacademy.com/inventure-pathfinder-online/home
 placeholder: true
 ---
-
-> **To fill in:** the exact date, the academic year (assumed 2026–27) and a screenshot for the cover.
 
 *Written by Reyansh Sen.*
 

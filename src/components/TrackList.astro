@@ -48,18 +48,17 @@ const tracks = [
     display: grid;
     gap: 6px;
     align-content: start;
-    padding: 18px 20px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-left: 5px solid var(--orange);
-    border-radius: 3px;
-    transition: border-color 0.2s;
+    padding: 0 0 18px;
   }
-  .tracks li:nth-child(2) .track {
-    border-left-color: var(--blue);
+  .tracks:not(.on-band) li + li .track {
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
   }
-  .track:hover {
-    border-color: var(--text);
+  .tracks:not(.on-band) li:first-child .track-label {
+    color: var(--orange-glow);
+  }
+  .tracks:not(.on-band) li:nth-child(2) .track-label {
+    color: var(--blue);
   }
   .track-label {
     font-family: var(--font-display);
@@ -83,20 +82,15 @@ const tracks = [
     grid-template-columns: 1fr 1fr;
     gap: 0;
   }
+  .on-band {
+    gap: clamp(24px, 4vw, 48px);
+  }
   .on-band .track {
     background: none;
     border: 0;
-    border-left: 1px solid rgba(255, 255, 255, 0.3);
     border-radius: 0;
-    padding: 4px clamp(16px, 2.4vw, 32px);
+    padding: 0;
     color: #fff;
-  }
-  .on-band li:first-child .track {
-    border-left: 0;
-    padding-left: 0;
-  }
-  .on-band li:nth-child(2) .track {
-    border-left-color: rgba(255, 255, 255, 0.3);
   }
   .on-band .track-label {
     font-size: clamp(24px, 2.4vw, 30px);
@@ -116,11 +110,6 @@ const tracks = [
     .on-band {
       grid-template-columns: 1fr;
       gap: 22px;
-    }
-    .on-band .track,
-    .on-band li:first-child .track {
-      border-left: 0;
-      padding: 0;
     }
   }
 </style>

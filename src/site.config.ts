@@ -38,7 +38,7 @@ export const site = {
   signups: {
     open: false,
     message:
-      "Sign-ups through the BA form are closed right now, but there's still space in the BA. Email the school's BA coordinator to ask to enrol.",
+      "Sign-ups through the BA form are closed right now, but there's still space in the BA. Email the school's BA coordinator to ask to enroll.",
   },
 
   /** How students join. Sign-ups run through the school's Beyond Academics (BA) program. */

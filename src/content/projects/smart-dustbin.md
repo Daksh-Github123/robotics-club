@@ -3,6 +3,7 @@ title: Smart Dustbin
 tagline: A touch-free bin that opens its lid when a hand comes near, so nobody has to touch a shared, dirty lid.
 academicYear: "2026-27"
 stream: robotics
+sprint: 1
 date: 2026-11-04
 categories: [Hardware, Automation]
 status: building
@@ -12,8 +13,6 @@ team: [Adwitya, Ananya, Mihika]
 tech: [ESP32, HC-SR04 ultrasonic sensor, MG995 servo, 4×AA battery pack, Voltage divider]
 placeholder: true
 ---
-
-> **To fill in:** photos, the final status after the BA Showcase, and what the team learned. The details below come from the project's planning notes.
 
 ## The problem
 

@@ -38,6 +38,7 @@ const facts = [
   { label: 'Where', value: site.meeting.where },
   { label: 'When', value: site.meeting.when },
   { label: 'Experience', value: 'None needed' },
+  { label: 'Friends', value: 'Join together and build one project as a team' },
 ];
 ---
 
@@ -148,8 +149,6 @@ const facts = [
     display: grid;
     gap: 10px;
     align-content: start;
-    padding-top: 18px;
-    border-top: 2px solid var(--navy);
   }
   .step-n {
     font-family: var(--font-display);
@@ -173,16 +172,11 @@ const facts = [
   }
   .facts {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     margin-block: 0;
   }
-  .fact {
-    padding: 4px clamp(16px, 2vw, 28px);
-    border-left: 1px solid rgba(255, 255, 255, 0.3);
-  }
-  .fact:first-child {
-    border-left: 0;
-    padding-left: 0;
+  .facts {
+    gap: 22px clamp(24px, 3vw, 40px);
   }
   .fact dt {
     font-weight: 800;
@@ -285,10 +279,6 @@ const facts = [
       grid-template-columns: 1fr 1fr;
       gap: 22px 0;
     }
-    .fact:nth-child(3) {
-      border-left: 0;
-      padding-left: 0;
-    }
     .faq-section {
       grid-template-columns: 1fr;
     }
@@ -299,10 +289,6 @@ const facts = [
   @media (max-width: 480px) {
     .facts {
       grid-template-columns: 1fr;
-    }
-    .fact {
-      border-left: 0;
-      padding-left: 0;
     }
     .qa p {
       padding-right: 0;

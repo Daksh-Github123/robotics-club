@@ -181,7 +181,7 @@ const fmt = (d: Date) =>
               <figure class="quote">
                 <blockquote>“{q.data.text}”</blockquote>
                 <figcaption>
-                  <span><strong>{q.data.name}</strong>, {q.data.grade}</span>
+                  <span><strong>{q.data.name}</strong>{q.data.grade && `, ${q.data.grade}`}</span>
                   {q.data.project && <span class="quote-project">{q.data.project}</span>}
                   {q.data.placeholder && <span class="ph-pill">placeholder</span>}
                 </figcaption>
@@ -294,6 +294,7 @@ const fmt = (d: Date) =>
   .band-grid {
     display: grid;
     grid-template-columns: 2fr 1fr;
+    gap: clamp(24px, 4vw, 48px);
     align-items: start;
   }
   /* The one motion moment: the band wipes in from the left on load */
@@ -382,14 +383,13 @@ const fmt = (d: Date) =>
   }
   .quote {
     margin: 0;
-    padding-left: 20px;
-    border-left: 5px solid var(--orange);
   }
   .quote blockquote {
     margin: 0 0 14px;
-    font-size: 21px;
-    font-weight: 500;
-    line-height: 1.4;
+    font-size: clamp(21px, 1.9vw, 25px);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
   }
   .quote figcaption {
     display: grid;
@@ -426,19 +426,7 @@ const fmt = (d: Date) =>
     display: grid;
     gap: 10px;
     margin-top: 8px;
-  }
-  .also li {
-    position: relative;
-    padding-left: 22px;
-  }
-  .also li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.55em;
-    width: 9px;
-    height: 9px;
-    background: var(--blue);
+    font-weight: 600;
   }
   .led-photo {
     margin: 0;

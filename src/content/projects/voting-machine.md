@@ -3,6 +3,7 @@ title: Electronic Voting Machine
 tagline: A button-per-candidate voting machine with an RFID lock that stops anyone voting twice, built to replace paper ballots at school.
 academicYear: "2025-26"
 stream: robotics
+sprint: 2
 date: 2026-03-01
 categories: [Hardware, Software]
 status: complete
@@ -13,8 +14,6 @@ team: [Daksh Singh]
 tech: [Arduino Uno R3, RC522 RFID reader, 74HC164 shift registers, 10 illuminated push buttons, 3D-printed case, Buzzer]
 placeholder: true
 ---
-
-> **To fill in:** photos and the exact date. The details below come from the project's build notes.
 
 ## The problem
 

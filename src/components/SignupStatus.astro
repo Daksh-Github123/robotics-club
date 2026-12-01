@@ -1,61 +1,49 @@
 ---
-/** The current sign-up status, from `signups` in src/site.config.ts. */
+/**
+ * The current sign-up status as a plain line of text, from `signups` in
+ * src/site.config.ts. On the homepage's blue band it gets its own column heading.
+ */
 import { site } from '../site.config';
 
 interface Props {
   class?: string;
-  /** "band": white text for the blue band on the homepage. */
+  /** "band": white text with a heading, for the blue band on the homepage. */
   tone?: 'default' | 'band';
 }
 const { class: cls, tone = 'default' } = Astro.props;
 const { open, message } = site.signups;
 ---
 
-<p class:list={['signup', open ? 'is-open' : 'is-closed', { 'on-band': tone === 'band' }, cls]} role="status">
-  <strong>{open ? 'Sign-ups are open' : 'Sign-up status'}</strong>
-  <span>{message}</span>
-</p>
+{
+  tone === 'band' ? (
+    <div class:list={['signup-band', cls]} role="status">
+      <strong>{open ? 'Sign-ups are open' : 'Sign-up status'}</strong>
+      <p>{message}</p>
+    </div>
+  ) : (
+    <p class:list={['signup', { 'is-open': open }, cls]} role="status">
+      {message}
+    </p>
+  )
+}
 
 <style>
   .signup {
-    display: grid;
-    gap: 2px;
-    padding: 14px 18px;
-    border-radius: 3px;
-    border-left: 5px solid var(--blue);
-    background: var(--bg-2);
+    font-weight: 700;
     color: var(--text);
-    font-size: 16px;
-    max-width: 62ch;
+    max-width: 60ch;
   }
-  .signup.is-open {
-    border-left-color: var(--orange);
-    background: var(--orange-soft);
-  }
-  .signup strong {
-    font-size: 16px;
-  }
-  .on-band {
-    padding: 4px 0 4px clamp(16px, 2.4vw, 32px);
-    border-left: 1px solid rgba(255, 255, 255, 0.3);
-    border-radius: 0;
-    background: none;
+  .signup-band {
+    display: grid;
+    gap: 6px;
+    align-content: start;
     color: #dbe4f5;
   }
-  .on-band strong {
+  .signup-band strong {
     color: #fff;
     font-family: var(--font-display);
-    font-size: clamp(20px, 1.8vw, 22px);
-    margin-bottom: 4px;
-  }
-  .on-band.is-open strong {
-    color: var(--orange);
-  }
-  @media (max-width: 900px) {
-    .on-band {
-      padding: 22px 0 0;
-      border-left: 0;
-      border-top: 1px solid rgba(255, 255, 255, 0.3);
-    }
+    font-size: clamp(24px, 2.4vw, 30px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
   }
 </style>

@@ -3,6 +3,7 @@ title: Reunited
 tagline: An online lost and found for Inventure Academy. Search for what you lost, claim it, and collect it from the Lost & Found desk with a code.
 academicYear: "2026-27"
 stream: software
+sprint: 1
 date: 2026-11-01
 categories: [Software, Website]
 status: deployed
@@ -16,8 +17,6 @@ links:
     url: https://www.reunited.co.in/
 placeholder: true
 ---
-
-> **To fill in:** the problem in Arnav's words, how many items have been returned, when it launched (assumed 2026–27), and a screenshot for the cover.
 
 ## The problem
 

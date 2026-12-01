@@ -6,7 +6,7 @@
 import type { CollectionEntry } from 'astro:content';
 import ProjectMedia from './ProjectMedia.astro';
 import Icon from './Icon.astro';
-import { yearLabel, teamNames } from '../lib/meta';
+import { sprintLabel, teamNames } from '../lib/meta';
 
 interface Props {
   projects: CollectionEntry<'projects'>[];
@@ -30,7 +30,7 @@ const { projects, total } = Astro.props;
               <span class={`stream stream-${p.data.stream}`}>{p.data.stream === 'software' ? 'Software' : 'Robotics'}</span>
               <p class="hg-meta">
                 <span>{teamNames(p.data.team)}</span>
-                <span>{yearLabel(p.data.academicYear)}</span>
+                <span>{sprintLabel(p.data.academicYear, p.data.sprint)}</span>
               </p>
               <h3>
                 <a class="hg-link" href={`/projects/${p.id}/`}>

@@ -29,6 +29,11 @@ const projects = defineCollection({
     academicYear: z.string().regex(/^\d{4}-\d{2}$/, 'Write the academic year like "2025-26"'),
     /** Which stream the project was built in: software or robotics. */
     stream: z.enum(['software', 'robotics']),
+    /**
+     * Which half of the academic year it was built in: 1 = June to November,
+     * 2 = December to March. Shown as e.g. "2026–27 Sprint 1".
+     */
+    sprint: z.union([z.literal(1), z.literal(2)]),
     date: z.coerce.date(),
     categories: z.array(z.string()).default([]),
     status: z.enum(['concept', 'building', 'complete', 'deployed']).default('building'),
@@ -111,8 +116,8 @@ const quotes = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/quotes' }),
   schema: z.object({
     name: z.string(),
-    /** e.g. "Grade 9" */
-    grade: z.string(),
+    /** e.g. "Grade 9" (optional) */
+    grade: z.string().optional(),
     /** Project they worked on (optional) */
     project: z.string().optional(),
     text: z.string(),

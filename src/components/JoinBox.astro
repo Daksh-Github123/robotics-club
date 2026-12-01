@@ -16,7 +16,7 @@ const { title = 'Joining' } = Astro.props;
   <div class="container join-grid">
   <div>
     <h2 class="h2">{title}</h2>
-    <p class="lede">Sign up when the school opens Beyond Academics (BA) sign-ups. Spots are first come, first served.</p>
+    <p class="lede">Sign up when the school opens Beyond Academics (BA) sign-ups. Spots are first come, first served. You can join with friends and build a project together as a team.</p>
     <SignupStatus class="join-status" />
     <div class="join-cta">
       <a href="/join/" class="btn btn-dark">Full details and FAQ</a>
@@ -29,8 +29,9 @@ const { title = 'Joining' } = Astro.props;
     <div><dt>Where</dt><dd>{site.meeting.where}</dd></div>
     <div>
       <dt>Cost</dt>
-      <dd>Robotics members buy the parts for their own project, after planning exactly what they need. Software projects usually cost nothing.</dd>
+      <dd>Robotics members buy the parts for their own project, after planning exactly what they need. The robot is fully yours after the BA, and it's up to you whether to keep using it. Software projects usually cost nothing.</dd>
     </div>
+    <div><dt>Friends</dt><dd>Welcome: sign up together and work on one project as a team</dd></div>
     <div><dt>Bring</dt><dd>A working laptop to every class</dd></div>
     <div><dt>Experience</dt><dd>None needed, just a willingness to learn</dd></div>
   </dl>
@@ -57,7 +58,6 @@ const { title = 'Joining' } = Astro.props;
   }
   :global(.join-status) {
     margin-top: 18px;
-    background: #fff !important;
   }
   .btn-dark {
     background: var(--navy);

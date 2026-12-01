@@ -3,7 +3,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProjectMedia from '../../components/ProjectMedia.astro';
 import Icon from '../../components/Icon.astro';
-import { formatDate, sortProjects, statusLabel, yearLabel, mediaIcon } from '../../lib/meta';
+import { sortProjects, statusLabel, sprintLabel, mediaIcon } from '../../lib/meta';
 
 export async function getStaticPaths() {
   const projects = sortProjects(await getCollection('projects'));
@@ -34,9 +34,7 @@ const { Content } = await render(project);
       <div class="pd-meta">
         <span class={`stream stream-${d.stream}`}>{d.stream === 'software' ? 'Software' : 'Robotics'}</span>
         <span class={`chip status status-${d.status}`}>{statusLabel[d.status]}</span>
-        <span class="chip">{yearLabel(d.academicYear)}</span>
-        <span class="chip"><time datetime={d.date.toISOString()}>{formatDate(d.date)}</time></span>
-        {d.placeholder && <span class="ph-pill">placeholder</span>}
+        <span class="chip">{sprintLabel(d.academicYear, d.sprint)}</span>
       </div>
       <h1 class="display pd-title">{d.title}</h1>
       <p class="lede">{d.tagline}</p>

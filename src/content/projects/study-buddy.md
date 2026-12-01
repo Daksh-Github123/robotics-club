@@ -3,21 +3,20 @@ title: Study Buddy
 tagline: A mentoring website for Inventure Academy, where students sign up as a mentee to get help or as a mentor to help others.
 academicYear: "2026-27"
 stream: software
+sprint: 1
 date: 2026-11-01
 categories: [Software, Website]
 status: deployed
 featured: false
-outcome: A peer-mentoring website now running on the school's own web address, built by Arnav Ravinder.
+outcome: A peer-mentoring website now running on the school's own web address, built by a team of five students.
 size: normal
-team: [Arnav Ravinder]
+team: [Arnav Ravinder, Nikhil Singh, Yashvardhan Sanghi, Aditya Bhat, Aniruddha RJ]
 tech: [Google sign-in, Firebase]
 links:
   - label: Open Study Buddy
     url: https://studybuddy.inventureacademy.com/
 placeholder: true
 ---
-
-> **To fill in:** the problem it solves in Arnav's words, how mentors and mentees get matched, how many students use it, the exact date and academic year (assumed 2026–27), and a screenshot for the cover.
 
 ## What it is
 

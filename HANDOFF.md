@@ -65,6 +65,8 @@ Tip: you can paste a finished submission into Claude (or any AI assistant) along
 title: Smart Door Sensor
 tagline: One sentence pitch.
 academicYear: "2026-27"            # always in quotes, written like "2026-27"; becomes a filter button
+stream: robotics                   # software | robotics
+sprint: 2                          # 1 = June to November, 2 = December to March; shown as "2026–27 Sprint 2"
 date: 2027-03-01
 categories: [Hardware, Software]   # anything you like; these become filter buttons
 status: building                   # concept | building | complete | deployed
@@ -135,6 +137,20 @@ Each person is one file in `src/content/members/`.
 - **When someone graduates, just change `status: current` to `status: alumni`.** Don't delete them; the alumni list is part of the club's story.
 - Add a `contact:` block (email / instagram / discord / linkedin) to list them on the Join page as someone students can message.
 - Photos go in `public/media/members/` and are referenced as `photo: /media/members/name.jpg` (square images work best).
+
+## Project details still missing
+
+These notes used to sit at the top of each project page. They're kept here instead so they aren't public. Some are partly done (for example, the Line Follower team and parts are now filled in).
+
+- **ASL Translator Glove** (`asl-translator-glove.md`): photos, the final status after the BA Showcase, and which letters it can read reliably. The details below come from the project's planning notes.
+- **Classroom Energy Audit** (`classroom-energy-audit.md`): photos, the final status after the BA Showcase, and any data collected. The details below come from the project's planning notes.
+- **Searchable Pathfinder** (`pathfinder.md`): the exact date, the academic year (assumed 2026–27) and a screenshot for the cover.
+- **Race Timer** (`race-timer.md`): the problem it solves, how it works, the final camera choice, photos, and the status after the BA Showcase. So far the notes only cover the approach below.
+- **Reunited** (`reunited.md`): the problem in Arnav's words, how many items have been returned, when it launched (assumed 2026–27), and a screenshot for the cover.
+- **Smart Dustbin** (`smart-dustbin.md`): photos, the final status after the BA Showcase, and what the team learned. The details below come from the project's planning notes.
+- **Study Buddy** (`study-buddy.md`): the problem it solves in Arnav's words, how mentors and mentees get matched, how many students use it, the exact date and academic year (assumed 2026–27), and a screenshot for the cover.
+- **Electronic Voting Machine** (`voting-machine.md`): photos and the exact date. The details below come from the project's build notes.
+- **Line Follower** (`line-follower.md`): the finish date, the exact parts used, photos and the member list. The format described below is real.
 
 ## Remove the placeholders
 

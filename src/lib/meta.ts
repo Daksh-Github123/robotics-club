@@ -23,6 +23,8 @@ export const statusLabel: Record<ProjectStatus, string> = {
 
 /** "2025-26" → "2025–26" (with a proper en dash). */
 export const yearLabel = (academicYear: string) => academicYear.replace('-', '–');
+/** "2026–27 Sprint 1": the academic year plus which half of it. */
+export const sprintLabel = (academicYear: string, sprint: number) => `${yearLabel(academicYear)} Sprint ${sprint}`;
 
 /** Team as readable names: "Reyansh Sen (coding)" → "Reyansh Sen"; joined with commas and "and". */
 export function teamNames(team: string[]) {
