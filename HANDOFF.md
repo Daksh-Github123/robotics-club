@@ -143,7 +143,7 @@ Each person is one file in `src/content/members/`.
 These notes used to sit at the top of each project page. They're kept here instead so they aren't public. Some are partly done (for example, the Line Follower team and parts are now filled in).
 
 - **ASL Translator Glove** (`asl-translator-glove.md`): photos, the final status after the BA Showcase, and which letters it can read reliably. The details below come from the project's planning notes.
-- **Classroom Energy Audit** (`classroom-energy-audit.md`): photos, the final status after the BA Showcase, and any data collected. The details below come from the project's planning notes.
+- **Classroom Energy Audit** (`classroom-energy-audit.md`): photos and any data collected. (Status and the team's story came from Aania in December 2026: the prototype was finished and tested.)
 - **Searchable Pathfinder** (`pathfinder.md`): the exact date, the academic year (assumed 2026–27) and a screenshot for the cover.
 - **Race Timer** (`race-timer.md`): the problem it solves, how it works, the final camera choice, photos, and the status after the BA Showcase. So far the notes only cover the approach below.
 - **Reunited** (`reunited.md`): the problem in Arnav's words, how many items have been returned, when it launched (assumed 2026–27), and a screenshot for the cover.

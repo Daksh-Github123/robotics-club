@@ -6,20 +6,36 @@ stream: robotics
 sprint: 1
 date: 2026-11-04
 categories: [Sustainability, IoT]
-status: building
+status: complete
 featured: false
-outcome: Logs when a classroom's lights are on with nobody inside, without touching the room's wiring. A two-person 9th grade team, first project.
+outcome: A working, tested prototype that flags classrooms where the lights are on but nobody is there. A two-person 9th grade team, first project.
 size: wide
 team: [Aania, Siddharth]
 tech: [ESP32, BH1750 light sensor, HC-SR501 PIR motion sensor]
 placeholder: true
 ---
 
-## The problem
+*Written by Aania.*
 
-Lights and fans are often left on in empty classrooms. Nobody knows how often it happens or what it costs.
+## What we built
+
+Our project was to develop a motion-sensor-based classroom monitoring system. It detected whether students were present in a classroom while the lights were switched on. If no movement was detected while the lights remained on, the system would flag the classroom, helping identify unnecessary electricity consumption.
+
+## Where it got to
+
+We finished the prototype of the project. We tested it, and it worked.
+
+## Challenges
+
+Some of the challenges we faced were some of the components not working and assembling the project correctly. We fixed these problems through repeated testing and changing which components we used.
+
+## What it was like
+
+Initially, we were excited because we had the opportunity to apply our knowledge of coding and electronics to solve a real-world problem. There were frustrating moments when the system did not respond as expected, particularly during testing. However, getting the prototype to work successfully was extremely rewarding and satisfying.
 
 ## How it works
+
+*From the team's planning notes.*
 
 The kit watches one classroom without touching its wiring. Everything mounts with tape or velcro.
 
