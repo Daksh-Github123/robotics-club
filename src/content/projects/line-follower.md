@@ -9,6 +9,7 @@ categories: [Hardware, Software]
 status: complete
 featured: false
 size: wide
+cover: /media/projects/line-follower.webp
 team: [Bhargav Srikanth, Ishan Goswami, Siddhant Pathi, Daksh Singh]
 tech: [Arduino UNO, 2× IR sensors, Acrylic chassis, N20 motors]
 placeholder: true

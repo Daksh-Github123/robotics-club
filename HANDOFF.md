@@ -149,8 +149,7 @@ These notes used to sit at the top of each project page. They're kept here inste
 - **Reunited** (`reunited.md`): the problem in Arnav's words, how many items have been returned, when it launched (assumed 2026–27), and a screenshot for the cover.
 - **Smart Dustbin** (`smart-dustbin.md`): photos, the final status after the BA Showcase, and what the team learned. The details below come from the project's planning notes.
 - **Study Buddy** (`study-buddy.md`): the problem it solves in Arnav's words, how mentors and mentees get matched, how many students use it, the exact date and academic year (assumed 2026–27), and a screenshot for the cover.
-- **Electronic Voting Machine** (`voting-machine.md`): photos and the exact date. The details below come from the project's build notes.
-- **Line Follower** (`line-follower.md`): the finish date, the exact parts used, photos and the member list. The format described below is real.
+- **Electronic Voting Machine** (`voting-machine.md`): the exact date, and a photo of the finished, closed case (the current cover shows the wiring inside).
 
 ## Remove the placeholders
 
